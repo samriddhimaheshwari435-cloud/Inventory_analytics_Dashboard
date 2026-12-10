@@ -1,0 +1,151 @@
+product_id,product_name,category,supplier,stock,reorder_point,unit_cost,units_sold,sales_revenue,last_restocked,lead_time_days
+SKU-0001,Wireless Mouse,Electronics,PrimeSource,170,36,1945.06,184,648677.38,2026-10-25,3
+SKU-0002,Denim Jeans,Clothing,Urban Wholesale,191,53,2440.15,302,937153.76,2026-07-02,11
+SKU-0003,Coffee Mug,Home & Kitchen,Urban Wholesale,47,61,955.31,329,607103.46,2026-08-24,10
+SKU-0004,Shampoo,Beauty,Apex Traders,23,42,602.87,373,435405.44,2026-10-12,14
+SKU-0005,Football,Sports,PrimeSource,182,32,1906.11,33,125706.71,2026-07-31,17
+SKU-0006,Marker Set,Stationery,Apex Traders,94,38,522.84,211,143037.17,2026-07-20,15
+SKU-0007,Bluetooth Speaker,Electronics,Nova Distributors,95,63,1873.39,175,492399.82,2026-11-17,11
+SKU-0008,Hoodie,Clothing,BrightSupply Co.,120,21,510.15,289,201329.66,2026-08-21,15
+SKU-0009,Desk Lamp,Home & Kitchen,Urban Wholesale,41,56,1118.21,266,430326.4,2026-07-15,18
+SKU-0010,Lip Balm,Beauty,Nova Distributors,218,34,2020.7,377,1370005.83,2026-08-08,4
+SKU-0011,Sports Bottle,Sports,Urban Wholesale,209,15,535.77,335,319768.32,2026-09-07,16
+SKU-0012,Notebook,Stationery,BrightSupply Co.,144,37,1961.69,214,538524.57,2026-10-17,4
+SKU-0013,USB-C Hub,Electronics,BrightSupply Co.,170,38,1685.93,359,1135900.16,2026-08-19,14
+SKU-0014,Cotton Shirt,Clothing,Nova Distributors,23,42,1404.04,334,553021.17,2026-09-29,10
+SKU-0015,Lunch Box,Home & Kitchen,PrimeSource,71,35,571.81,416,326419.39,2026-07-06,3
+SKU-0016,Body Lotion,Beauty,Urban Wholesale,238,29,735.8,185,228575.09,2026-09-01,17
+SKU-0017,Yoga Mat,Sports,PrimeSource,106,35,1675.89,178,390373.64,2026-10-01,2
+SKU-0018,Gel Pen Pack,Stationery,BrightSupply Co.,200,51,266.07,294,101942.91,2026-06-21,12
+SKU-0019,Keyboard,Electronics,BrightSupply Co.,129,49,418.93,210,133016.03,2026-10-19,8
+SKU-0020,Leggings,Clothing,Apex Traders,157,33,1592.34,403,809909.6,2026-09-30,21
+SKU-0021,Bedsheet,Home & Kitchen,Nova Distributors,128,49,2275.57,194,914140.17,2026-10-14,17
+SKU-0022,Face Wash,Beauty,Nova Distributors,205,37,1804.97,310,694709.74,2026-09-11,20
+SKU-0023,Resistance Band,Sports,Nova Distributors,183,25,1163.93,304,601610.52,2026-08-24,5
+SKU-0024,Highlighter Set,Stationery,Urban Wholesale,5,52,2147.99,209,700549.91,2026-10-06,14
+SKU-0025,Power Bank,Electronics,Apex Traders,24,47,1478.96,265,605529.87,2026-07-12,2
+SKU-0026,Jacket,Clothing,Apex Traders,48,31,1257.75,279,438020.19,2026-10-30,13
+SKU-0027,Water Bottle,Home & Kitchen,BrightSupply Co.,77,61,463.81,415,284780.93,2026-08-12,13
+SKU-0028,Moisturiser,Beauty,BrightSupply Co.,39,62,100.98,178,34036.37,2026-11-19,3
+SKU-0029,Skipping Rope,Sports,PrimeSource,174,39,1239.75,188,394625.6,2026-08-25,11
+SKU-0030,Sticky Notes,Stationery,BrightSupply Co.,247,31,700.43,231,253534.03,2026-10-10,2
+SKU-0031,Webcam,Electronics,Apex Traders,2,59,2073.55,230,799471.5,2026-10-05,4
+SKU-0032,Basic T-Shirt,Clothing,Urban Wholesale,30,29,1695.35,106,330776.95,2026-06-15,17
+SKU-0033,Storage Box,Home & Kitchen,Nova Distributors,159,60,309.5,409,150072.42,2026-11-05,13
+SKU-0034,Sunscreen,Beauty,PrimeSource,80,56,955.61,195,270437.61,2026-10-25,21
+SKU-0035,Gym Gloves,Sports,Nova Distributors,161,40,759.2,380,588312.98,2026-10-29,5
+SKU-0036,Planner,Stationery,PrimeSource,77,36,155.26,407,126197.97,2026-11-14,16
+SKU-0037,Wireless Mouse,Electronics,BrightSupply Co.,58,59,2231.9,53,171537.2,2026-11-27,17
+SKU-0038,Denim Jeans,Clothing,Apex Traders,106,33,1669.38,372,1154735.94,2026-09-23,7
+SKU-0039,Coffee Mug,Home & Kitchen,Apex Traders,246,27,2344.88,18,81864.51,2026-06-23,5
+SKU-0040,Shampoo,Beauty,PrimeSource,95,44,485.1,303,196462.45,2026-10-11,8
+SKU-0041,Football,Sports,BrightSupply Co.,83,63,1953.53,212,532885.78,2026-06-15,2
+SKU-0042,Marker Set,Stationery,Urban Wholesale,72,21,608.81,12,9247.15,2026-10-08,12
+SKU-0043,Bluetooth Speaker,Electronics,Apex Traders,199,44,1749.41,178,595984.55,2026-11-26,16
+SKU-0044,Hoodie,Clothing,Apex Traders,214,21,1859.21,185,698633.7,2026-11-16,9
+SKU-0045,Desk Lamp,Home & Kitchen,Urban Wholesale,34,39,783.83,215,346794.65,2026-08-29,7
+SKU-0046,Lip Balm,Beauty,BrightSupply Co.,129,16,2315.4,252,1022419.61,2026-07-02,4
+SKU-0047,Sports Bottle,Sports,PrimeSource,194,35,389.53,7,4679.69,2026-10-29,20
+SKU-0048,Notebook,Stationery,Urban Wholesale,112,38,2019.71,268,631646.62,2026-08-03,4
+SKU-0049,USB-C Hub,Electronics,Nova Distributors,65,54,2081.25,197,678245.09,2026-07-16,14
+SKU-0050,Cotton Shirt,Clothing,BrightSupply Co.,195,45,2175.3,125,409357.43,2026-06-17,10
+SKU-0051,Lunch Box,Home & Kitchen,BrightSupply Co.,250,58,1645.49,118,269009.34,2026-10-13,6
+SKU-0052,Body Lotion,Beauty,Apex Traders,218,55,1876.47,403,917466.34,2026-09-06,13
+SKU-0053,Yoga Mat,Sports,Nova Distributors,49,56,403.86,137,71190.39,2026-06-19,20
+SKU-0054,Gel Pen Pack,Stationery,Apex Traders,40,29,451.38,244,138740.94,2026-08-25,2
+SKU-0055,Keyboard,Electronics,Apex Traders,50,23,181.0,349,108119.22,2026-08-30,15
+SKU-0056,Leggings,Clothing,BrightSupply Co.,215,30,1011.36,413,827553.6,2026-07-11,19
+SKU-0057,Bedsheet,Home & Kitchen,Nova Distributors,128,24,151.73,373,78493.04,2026-08-07,13
+SKU-0058,Face Wash,Beauty,Nova Distributors,73,17,1066.92,7,12304.74,2026-06-23,4
+SKU-0059,Resistance Band,Sports,PrimeSource,27,17,2091.14,172,447493.69,2026-07-03,18
+SKU-0060,Highlighter Set,Stationery,PrimeSource,62,63,2261.01,138,589873.78,2026-08-09,14
+SKU-0061,Power Bank,Electronics,BrightSupply Co.,192,21,1957.44,347,1112929.07,2026-06-09,19
+SKU-0062,Jacket,Clothing,Urban Wholesale,203,34,1181.17,289,478973.3,2026-11-19,4
+SKU-0063,Water Bottle,Home & Kitchen,Nova Distributors,42,35,1218.19,255,465689.35,2026-09-01,9
+SKU-0064,Moisturiser,Beauty,Urban Wholesale,112,33,849.0,80,97263.66,2026-07-11,20
+SKU-0065,Skipping Rope,Sports,Nova Distributors,222,39,2294.63,324,1233149.83,2026-06-11,18
+SKU-0066,Sticky Notes,Stationery,BrightSupply Co.,52,55,1647.1,234,674977.61,2026-11-17,7
+SKU-0067,Webcam,Electronics,Urban Wholesale,9,25,1849.16,252,916917.35,2026-06-18,4
+SKU-0068,Basic T-Shirt,Clothing,Urban Wholesale,165,19,1553.3,263,502586.73,2026-08-28,20
+SKU-0069,Storage Box,Home & Kitchen,PrimeSource,249,62,382.34,75,49149.75,2026-09-11,17
+SKU-0070,Sunscreen,Beauty,Nova Distributors,242,62,1997.01,42,143473.24,2026-11-21,3
+SKU-0071,Gym Gloves,Sports,BrightSupply Co.,43,23,1557.69,58,153028.9,2026-09-06,11
+SKU-0072,Planner,Stationery,Urban Wholesale,189,53,1328.06,386,829204.25,2026-10-19,13
+SKU-0073,Wireless Mouse,Electronics,Apex Traders,219,20,2331.18,331,951657.84,2026-09-04,15
+SKU-0074,Denim Jeans,Clothing,Urban Wholesale,239,53,1072.68,91,143195.25,2026-07-21,19
+SKU-0075,Coffee Mug,Home & Kitchen,Nova Distributors,164,28,1917.02,335,930369.15,2026-10-05,5
+SKU-0076,Shampoo,Beauty,BrightSupply Co.,22,61,407.81,235,145109.46,2026-11-07,16
+SKU-0077,Football,Sports,Urban Wholesale,246,61,1402.6,154,346767.28,2026-11-05,9
+SKU-0078,Marker Set,Stationery,PrimeSource,1,50,2467.18,356,1108922.05,2026-10-13,19
+SKU-0079,Bluetooth Speaker,Electronics,BrightSupply Co.,31,21,1609.02,203,588521.08,2026-08-24,2
+SKU-0080,Hoodie,Clothing,Nova Distributors,187,56,1160.35,183,336697.12,2026-10-05,10
+SKU-0081,Desk Lamp,Home & Kitchen,Urban Wholesale,134,60,786.23,311,306883.92,2026-09-21,21
+SKU-0082,Lip Balm,Beauty,PrimeSource,177,29,2203.44,327,901447.64,2026-08-03,21
+SKU-0083,Sports Bottle,Sports,Apex Traders,35,47,1679.26,263,884254.31,2026-06-28,2
+SKU-0084,Notebook,Stationery,Urban Wholesale,117,22,636.23,359,305675.15,2026-11-28,20
+SKU-0085,USB-C Hub,Electronics,Apex Traders,236,16,1656.14,7,13900.85,2026-07-06,14
+SKU-0086,Cotton Shirt,Clothing,PrimeSource,250,26,2012.64,124,300571.53,2026-08-02,18
+SKU-0087,Lunch Box,Home & Kitchen,Urban Wholesale,31,53,2322.74,356,1609205.68,2026-09-11,2
+SKU-0088,Body Lotion,Beauty,BrightSupply Co.,29,21,540.38,294,295172.33,2026-08-24,14
+SKU-0089,Yoga Mat,Sports,Urban Wholesale,116,22,2134.53,342,973386.62,2026-11-28,7
+SKU-0090,Gel Pen Pack,Stationery,Urban Wholesale,135,64,1787.82,316,678944.3,2026-11-18,14
+SKU-0091,Keyboard,Electronics,Urban Wholesale,56,59,148.97,195,38184.28,2026-09-25,3
+SKU-0092,Leggings,Clothing,BrightSupply Co.,97,64,495.57,250,234761.04,2026-10-16,14
+SKU-0093,Bedsheet,Home & Kitchen,PrimeSource,116,22,1450.27,108,224962.63,2026-09-16,13
+SKU-0094,Face Wash,Beauty,PrimeSource,66,47,1762.95,188,427887.72,2026-09-08,12
+SKU-0095,Resistance Band,Sports,Apex Traders,237,38,1036.9,58,76822.48,2026-06-13,7
+SKU-0096,Highlighter Set,Stationery,Urban Wholesale,159,36,793.05,331,460134.85,2026-06-09,10
+SKU-0097,Power Bank,Electronics,BrightSupply Co.,218,25,1048.56,398,605620.12,2026-06-18,2
+SKU-0098,Jacket,Clothing,Nova Distributors,124,38,1072.17,66,119861.22,2026-09-28,13
+SKU-0099,Water Bottle,Home & Kitchen,Urban Wholesale,142,47,1768.42,248,636100.77,2026-10-17,17
+SKU-0100,Moisturiser,Beauty,Urban Wholesale,51,36,1393.15,224,465796.75,2026-06-10,12
+SKU-0101,Skipping Rope,Sports,PrimeSource,145,59,1853.61,58,175073.79,2026-07-21,12
+SKU-0102,Sticky Notes,Stationery,PrimeSource,63,30,2008.68,220,715643.68,2026-11-23,4
+SKU-0103,Webcam,Electronics,Apex Traders,225,57,221.91,346,108766.3,2026-08-21,8
+SKU-0104,Basic T-Shirt,Clothing,Urban Wholesale,190,30,469.7,32,17494.61,2026-09-13,18
+SKU-0105,Storage Box,Home & Kitchen,Apex Traders,107,33,2147.83,299,1105098.74,2026-08-02,4
+SKU-0106,Sunscreen,Beauty,PrimeSource,130,62,940.88,36,63797.3,2026-09-15,8
+SKU-0107,Gym Gloves,Sports,Nova Distributors,37,50,1733.22,317,966363.07,2026-10-01,2
+SKU-0108,Planner,Stationery,Apex Traders,196,41,558.24,198,144532.29,2026-09-16,18
+SKU-0109,Wireless Mouse,Electronics,PrimeSource,249,42,2473.32,88,455068.35,2026-08-05,4
+SKU-0110,Denim Jeans,Clothing,Apex Traders,219,34,1145.44,141,301624.68,2026-11-23,10
+SKU-0111,Coffee Mug,Home & Kitchen,Apex Traders,238,22,1197.2,132,317917.41,2026-06-14,2
+SKU-0112,Shampoo,Beauty,BrightSupply Co.,50,29,616.65,85,89479.27,2026-07-23,11
+SKU-0113,Football,Sports,PrimeSource,69,27,251.5,353,155870.99,2026-08-22,14
+SKU-0114,Marker Set,Stationery,Apex Traders,206,53,1690.35,259,655947.07,2026-07-20,12
+SKU-0115,Bluetooth Speaker,Electronics,BrightSupply Co.,242,57,875.91,142,233857.34,2026-07-29,19
+SKU-0116,Hoodie,Clothing,BrightSupply Co.,112,60,1284.26,131,329369.84,2026-09-22,8
+SKU-0117,Desk Lamp,Home & Kitchen,Apex Traders,220,41,1269.6,219,425022.53,2026-06-04,20
+SKU-0118,Lip Balm,Beauty,Nova Distributors,101,23,1593.69,8,16982.65,2026-10-15,2
+SKU-0119,Sports Bottle,Sports,Nova Distributors,179,37,2321.92,179,714271.46,2026-08-21,2
+SKU-0120,Notebook,Stationery,Urban Wholesale,44,50,727.54,223,337902.74,2026-07-09,14
+SKU-0121,USB-C Hub,Electronics,PrimeSource,256,53,1217.28,275,614156.49,2026-10-10,21
+SKU-0122,Cotton Shirt,Clothing,Apex Traders,119,58,1964.82,35,126932.77,2026-07-08,10
+SKU-0123,Lunch Box,Home & Kitchen,PrimeSource,249,47,1402.87,177,517808.86,2026-11-03,7
+SKU-0124,Body Lotion,Beauty,Nova Distributors,252,52,1846.36,269,629617.85,2026-10-08,2
+SKU-0125,Yoga Mat,Sports,PrimeSource,250,39,1953.38,368,1144201.56,2026-10-03,21
+SKU-0126,Gel Pen Pack,Stationery,Apex Traders,19,54,1055.42,274,485162.52,2026-08-25,18
+SKU-0127,Keyboard,Electronics,Apex Traders,115,56,2315.14,103,358659.0,2026-06-12,2
+SKU-0128,Leggings,Clothing,Urban Wholesale,242,48,313.29,321,189570.56,2026-11-29,19
+SKU-0129,Bedsheet,Home & Kitchen,Apex Traders,102,55,1860.3,163,416275.18,2026-11-12,14
+SKU-0130,Face Wash,Beauty,BrightSupply Co.,115,15,2151.7,399,1539704.42,2026-08-27,2
+SKU-0131,Resistance Band,Sports,Urban Wholesale,181,59,1030.33,258,365715.7,2026-09-17,19
+SKU-0132,Highlighter Set,Stationery,Nova Distributors,202,57,899.42,379,583179.26,2026-09-11,9
+SKU-0133,Power Bank,Electronics,Apex Traders,142,59,719.7,364,322373.67,2026-08-01,8
+SKU-0134,Jacket,Clothing,PrimeSource,110,55,1806.8,226,584552.08,2026-07-14,10
+SKU-0135,Water Bottle,Home & Kitchen,PrimeSource,31,43,380.9,82,56715.49,2026-07-21,13
+SKU-0136,Moisturiser,Beauty,BrightSupply Co.,128,60,1008.27,96,123668.61,2026-11-12,9
+SKU-0137,Skipping Rope,Sports,Apex Traders,91,25,209.89,235,77962.54,2026-06-10,14
+SKU-0138,Sticky Notes,Stationery,PrimeSource,116,36,887.78,373,617369.43,2026-09-01,12
+SKU-0139,Webcam,Electronics,Nova Distributors,90,59,743.55,165,179007.78,2026-06-23,20
+SKU-0140,Basic T-Shirt,Clothing,BrightSupply Co.,255,52,1345.03,94,223883.1,2026-11-26,7
+SKU-0141,Storage Box,Home & Kitchen,Apex Traders,77,31,637.57,78,98496.08,2026-11-30,7
+SKU-0142,Sunscreen,Beauty,Urban Wholesale,65,54,1423.46,247,550761.35,2026-06-29,11
+SKU-0143,Gym Gloves,Sports,PrimeSource,153,48,2486.99,111,554161.85,2026-10-13,17
+SKU-0144,Planner,Stationery,Apex Traders,44,43,499.62,137,121171.75,2026-10-04,21
+SKU-0145,Wireless Mouse,Electronics,Apex Traders,243,36,1303.76,62,166660.58,2026-07-20,4
+SKU-0146,Denim Jeans,Clothing,Apex Traders,13,27,145.85,242,55850.57,2026-10-14,12
+SKU-0147,Coffee Mug,Home & Kitchen,Apex Traders,12,17,812.36,358,440680.88,2026-07-14,3
+SKU-0148,Shampoo,Beauty,Nova Distributors,116,25,1759.06,410,1099433.59,2026-10-20,10
+SKU-0149,Football,Sports,PrimeSource,75,20,49.08,177,10000.41,2026-11-11,12
+SKU-0150,Marker Set,Stationery,BrightSupply Co.,7,31,1246.73,175,412694.58,2026-09-07,18
