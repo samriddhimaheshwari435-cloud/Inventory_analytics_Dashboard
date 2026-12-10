@@ -9,6 +9,7 @@
 
 ## 👀 Dashboard Preview
 
+<<<<<<< HEAD
 Explore the dashboard interface through the screenshots below.
 
 ### 📊 Dashboard Overview
@@ -18,6 +19,19 @@ Explore the dashboard interface through the screenshots below.
 ![Inventory and stock analysis](screenshots/Dashboard2.png)
 
 > 💡 **Screenshot tip:** Keep these image files inside the `screenshots/` folder. Their filenames must match the links above. If you rename the images, update the paths in this README too.
+
+Add screenshots of your running dashboard to the `screenshots/` folder in this repository. The images will then appear here automatically on GitHub.
+
+### 1. Dashboard overview
+<P align ="Left">
+  <img src ="Screenshots/Dashboard.png" alt="Dashboard Overview" width="850">
+</P>
+
+### 2. Inventory and stock analysis
+<P align ="Left">
+  <img src ="Screenshots/Dashboard2.png" alt="Inventory and stock analysis" width="850">
+</P>
+>>>>>>> c183945931746f4500610ab5fd432ac144281ecb
 
 ---
 
