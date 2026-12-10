@@ -9,13 +9,14 @@ An interactive inventory analytics dashboard built with **Python, MySQL, Pandas,
 Add screenshots of your running dashboard to the `screenshots/` folder in this repository. The images will then appear here automatically on GitHub.
 
 ### 1. Dashboard overview
-
-![Dashboard overview](screenshots/Dashboard.png)
+<P align ="Left">
+  <img src ="Screenshots/Dashboard.png" alt="Dashboard Overview" width="850">
+</P>
 
 ### 2. Inventory and stock analysis
-
-![Inventory and stock analysis](screenshots/Dashboard2.png)
-
+<P align ="Left">
+  <img src ="Screenshots/Dashboard2.png" alt="Inventory and stock analysis" width="850">
+</P>
 
 **How to add your screenshots:**
 1. Run the dashboard locally and open it in your browser.
